@@ -90,3 +90,14 @@
     color: var(--color-accent);
     gap: 0.625rem;
 }
+
+@media (max-width: 768px) {
+    .service-card {
+        text-align: center;
+        align-items: center;
+    }
+
+    .service-card__features {
+        align-items: center;
+    }
+}

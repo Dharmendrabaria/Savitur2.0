@@ -79,18 +79,30 @@
     font-style: italic;
     margin-bottom: 2.5rem;
     position: relative;
-    padding-left: 2rem;
+    padding: 0 2rem;
 }
 
-.home__founder-quote::before {
-    content: '"';
+.home__founder-quote::before,
+.home__founder-quote::after {
     position: absolute;
-    top: -1.5rem;
-    left: -0.5rem;
     font-family: var(--font-heading);
     font-size: 5rem;
     color: var(--color-gray-100);
     line-height: 1;
+    opacity: 0.5;
+}
+
+.home__founder-quote::before {
+    content: '"';
+    top: -1.5rem;
+    left: -0.5rem;
+}
+
+.home__founder-quote::after {
+    content: '"';
+    bottom: -3.5rem;
+    right: -0.5rem;
+    transform: rotate(180deg);
 }
 
 .home__founder-actions {
@@ -125,12 +137,19 @@
     }
 
     .home__founder-quote::before {
+        top: -2rem;
         left: 50%;
         transform: translateX(-50%);
     }
 
+    .home__founder-quote::after {
+        bottom: -3.5rem;
+        right: 50%;
+        transform: translateX(50%) rotate(180deg);
+    }
+
     .home__founder-quote {
-        padding-left: 0;
+        padding: 1.5rem 0;
     }
 
     .home__founder-actions {

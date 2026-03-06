@@ -59,14 +59,16 @@
 
 .stats__label {
     font-size: var(--text-base);
-    font-weight: 600;
-    color: rgba(255, 255, 255, 0.9);
+    font-weight: 700;
+    color: #FFFFFF;
     margin-bottom: 0.25rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .stats__sublabel {
     font-size: var(--text-sm);
-    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
 }
 
 .stats__cta {

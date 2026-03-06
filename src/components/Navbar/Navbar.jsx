@@ -121,7 +121,11 @@ const Navbar = ({ mobileOpen, setMobileOpen }) => {
                         onClick={() => setMobileOpen(!mobileOpen)}
                         aria-label="Toggle menu"
                     >
-                        {mobileOpen ? <FiX size={24} /> : <FiMenu size={24} />}
+                        <div className="navbar__hamburger-box">
+                            <span className="navbar__hamburger-line"></span>
+                            <span className="navbar__hamburger-line"></span>
+                            <span className="navbar__hamburger-line"></span>
+                        </div>
                     </button>
                 </div>
 
