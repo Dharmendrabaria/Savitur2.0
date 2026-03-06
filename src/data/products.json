@@ -1,0 +1,711 @@
+{
+    "categories": [
+        "Intermediate",
+        "API",
+        "Lab Chemicals & Reagents",
+        "Excipients",
+        "Finished Formulation"
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Metformin HCl",
+            "cas": "1115-70-4",
+            "category": "API",
+            "description": "Antidiabetic API used in type 2 diabetes treatment."
+        },
+        {
+            "id": 2,
+            "name": "Atorvastatin Calcium",
+            "cas": "134523-03-8",
+            "category": "API",
+            "description": "Statin API for cholesterol management."
+        },
+        {
+            "id": 3,
+            "name": "Amlodipine Besylate",
+            "cas": "111470-99-6",
+            "category": "API",
+            "description": "Calcium channel blocker for hypertension."
+        },
+        {
+            "id": 4,
+            "name": "Omeprazole",
+            "cas": "73590-58-6",
+            "category": "API",
+            "description": "Proton pump inhibitor for acid reflux."
+        },
+        {
+            "id": 5,
+            "name": "Pantoprazole Sodium",
+            "cas": "138786-67-1",
+            "category": "API",
+            "description": "PPI for GERD and acid-related disorders."
+        },
+        {
+            "id": 6,
+            "name": "Clopidogrel Bisulfate",
+            "cas": "135046-48-9",
+            "category": "API",
+            "description": "Antiplatelet agent for cardiovascular use."
+        },
+        {
+            "id": 7,
+            "name": "Losartan Potassium",
+            "cas": "124750-99-8",
+            "category": "API",
+            "description": "ARB for hypertension and kidney protection."
+        },
+        {
+            "id": 8,
+            "name": "Rosuvastatin Calcium",
+            "cas": "147098-20-2",
+            "category": "API",
+            "description": "Statin API for hyperlipidemia."
+        },
+        {
+            "id": 9,
+            "name": "Escitalopram Oxalate",
+            "cas": "219861-08-2",
+            "category": "API",
+            "description": "SSRI antidepressant API."
+        },
+        {
+            "id": 10,
+            "name": "Montelukast Sodium",
+            "cas": "151767-02-1",
+            "category": "API",
+            "description": "Leukotriene antagonist for asthma."
+        },
+        {
+            "id": 11,
+            "name": "Sitagliptin Phosphate",
+            "cas": "654671-77-9",
+            "category": "API",
+            "description": "DPP-4 inhibitor for type 2 diabetes."
+        },
+        {
+            "id": 12,
+            "name": "Pregabalin",
+            "cas": "148553-50-8",
+            "category": "API",
+            "description": "Anticonvulsant for neuropathic pain."
+        },
+        {
+            "id": 13,
+            "name": "Telmisartan",
+            "cas": "144701-48-4",
+            "category": "API",
+            "description": "ARB antihypertensive API."
+        },
+        {
+            "id": 14,
+            "name": "Valsartan",
+            "cas": "137862-53-4",
+            "category": "API",
+            "description": "ARB for hypertension and heart failure."
+        },
+        {
+            "id": 15,
+            "name": "Gabapentin",
+            "cas": "60142-96-3",
+            "category": "API",
+            "description": "Anticonvulsant and neuropathic pain API."
+        },
+        {
+            "id": 16,
+            "name": "Ramipril",
+            "cas": "87333-19-5",
+            "category": "API",
+            "description": "ACE inhibitor for hypertension."
+        },
+        {
+            "id": 17,
+            "name": "Olmesartan Medoxomil",
+            "cas": "144689-24-7",
+            "category": "API",
+            "description": "ARB for hypertension."
+        },
+        {
+            "id": 18,
+            "name": "Duloxetine HCl",
+            "cas": "136434-34-9",
+            "category": "API",
+            "description": "SNRI antidepressant API."
+        },
+        {
+            "id": 19,
+            "name": "Irbesartan",
+            "cas": "138402-11-6",
+            "category": "API",
+            "description": "ARB antihypertensive."
+        },
+        {
+            "id": 20,
+            "name": "Lisinopril",
+            "cas": "76547-98-3",
+            "category": "API",
+            "description": "ACE inhibitor for heart failure management."
+        },
+        {
+            "id": 21,
+            "name": "4-Nitrobenzaldehyde",
+            "cas": "555-16-8",
+            "category": "Intermediate",
+            "description": "Key intermediate in synthesis of various pharmaceuticals."
+        },
+        {
+            "id": 22,
+            "name": "2-Chloro-4-nitroaniline",
+            "cas": "121-87-9",
+            "category": "Intermediate",
+            "description": "Used in synthesis of antibiotics and dyes."
+        },
+        {
+            "id": 23,
+            "name": "Benzaldehyde",
+            "cas": "100-52-7",
+            "category": "Intermediate",
+            "description": "Aromatic aldehyde intermediate for multiple drug molecules."
+        },
+        {
+            "id": 24,
+            "name": "4-Fluorobenzaldehyde",
+            "cas": "459-57-4",
+            "category": "Intermediate",
+            "description": "Fluorinated intermediate for CNS API synthesis."
+        },
+        {
+            "id": 25,
+            "name": "Ethyl 4-bromobenzoate",
+            "cas": "5798-75-4",
+            "category": "Intermediate",
+            "description": "Building block for cardiovascular APIs."
+        },
+        {
+            "id": 26,
+            "name": "N-Boc-L-Proline",
+            "cas": "15761-39-4",
+            "category": "Intermediate",
+            "description": "Protected amino acid for peptide synthesis."
+        },
+        {
+            "id": 27,
+            "name": "Methyl 3-nitrobenzoate",
+            "cas": "618-95-1",
+            "category": "Intermediate",
+            "description": "Nitro aromatic intermediate."
+        },
+        {
+            "id": 28,
+            "name": "Trifluoroacetic Acid",
+            "cas": "76-05-1",
+            "category": "Intermediate",
+            "description": "Used in Boc deprotection in peptide chemistry."
+        },
+        {
+            "id": 29,
+            "name": "Malonyl Chloride",
+            "cas": "1663-67-8",
+            "category": "Intermediate",
+            "description": "Intermediate for synthesis of barbiturates."
+        },
+        {
+            "id": 30,
+            "name": "Dimethyl Sulfoxide",
+            "cas": "67-68-5",
+            "category": "Intermediate",
+            "description": "Solvent and intermediate in API synthesis."
+        },
+        {
+            "id": 31,
+            "name": "Palladium on Carbon",
+            "cas": "7440-05-3",
+            "category": "Intermediate",
+            "description": "Catalyst for hydrogenation reactions."
+        },
+        {
+            "id": 32,
+            "name": "Phenylacetic Acid",
+            "cas": "103-82-2",
+            "category": "Intermediate",
+            "description": "Starting material for ampicillin synthesis."
+        },
+        {
+            "id": 33,
+            "name": "2-Aminothiazole",
+            "cas": "96-50-4",
+            "category": "Intermediate",
+            "description": "Heterocyclic intermediate for sulfonamides."
+        },
+        {
+            "id": 34,
+            "name": "4-Chlorobenzaldehyde",
+            "cas": "104-88-1",
+            "category": "Intermediate",
+            "description": "Chlorinated aromatic intermediate."
+        },
+        {
+            "id": 35,
+            "name": "Methyl Isobutyl Ketone",
+            "cas": "108-10-1",
+            "category": "Intermediate",
+            "description": "Solvent and intermediate in various reactions."
+        },
+        {
+            "id": 36,
+            "name": "Diethyl Malonate",
+            "cas": "105-53-3",
+            "category": "Intermediate",
+            "description": "Versatile building block in organic synthesis."
+        },
+        {
+            "id": 37,
+            "name": "Triethylamine",
+            "cas": "121-44-8",
+            "category": "Intermediate",
+            "description": "Base catalyst in API manufacturing."
+        },
+        {
+            "id": 38,
+            "name": "Acetic Anhydride",
+            "cas": "108-24-7",
+            "category": "Intermediate",
+            "description": "Acetylating agent in pharmaceutical synthesis."
+        },
+        {
+            "id": 39,
+            "name": "Benzyl Chloride",
+            "cas": "100-44-7",
+            "category": "Intermediate",
+            "description": "Benzylating agent for protection reactions."
+        },
+        {
+            "id": 40,
+            "name": "Thionyl Chloride",
+            "cas": "7719-09-7",
+            "category": "Intermediate",
+            "description": "Chlorinating agent for acid chloride synthesis."
+        },
+        {
+            "id": 41,
+            "name": "Microcrystalline Cellulose (MCC)",
+            "cas": "9004-34-6",
+            "category": "Excipients",
+            "description": "Widely used binder and filler in tablet formulations."
+        },
+        {
+            "id": 42,
+            "name": "Lactose Monohydrate",
+            "cas": "64044-51-5",
+            "category": "Excipients",
+            "description": "Common tablet diluent and binder."
+        },
+        {
+            "id": 43,
+            "name": "Magnesium Stearate",
+            "cas": "557-04-0",
+            "category": "Excipients",
+            "description": "Lubricant in tablet manufacturing."
+        },
+        {
+            "id": 44,
+            "name": "Povidone (PVP K30)",
+            "cas": "9003-39-8",
+            "category": "Excipients",
+            "description": "Binder for wet granulation."
+        },
+        {
+            "id": 45,
+            "name": "Croscarmellose Sodium",
+            "cas": "74811-65-7",
+            "category": "Excipients",
+            "description": "Superdisintegrant for rapid tablet dissolution."
+        },
+        {
+            "id": 46,
+            "name": "HPMC (Hydroxypropyl Methylcellulose)",
+            "cas": "9004-65-3",
+            "category": "Excipients",
+            "description": "Film coating and controlled release matrix."
+        },
+        {
+            "id": 47,
+            "name": "Sodium Starch Glycolate",
+            "cas": "9063-38-1",
+            "category": "Excipients",
+            "description": "Disintegrant for oral solid dosages."
+        },
+        {
+            "id": 48,
+            "name": "Mannitol",
+            "cas": "69-65-8",
+            "category": "Excipients",
+            "description": "Diluent for ODT and lyophilized formulations."
+        },
+        {
+            "id": 49,
+            "name": "Colloidal Silicon Dioxide",
+            "cas": "7631-86-9",
+            "category": "Excipients",
+            "description": "Glidant and anti-caking agent."
+        },
+        {
+            "id": 50,
+            "name": "Talc Pharmaceutical Grade",
+            "cas": "14807-96-6",
+            "category": "Excipients",
+            "description": "Glidant and lubricant in tablet formulations."
+        },
+        {
+            "id": 51,
+            "name": "Stearic Acid",
+            "cas": "57-11-4",
+            "category": "Excipients",
+            "description": "Lubricant in solid dosage forms."
+        },
+        {
+            "id": 52,
+            "name": "Polysorbate 80",
+            "cas": "9005-65-6",
+            "category": "Excipients",
+            "description": "Emulsifier in injectable and oral formulations."
+        },
+        {
+            "id": 53,
+            "name": "PEG 4000",
+            "cas": "25322-68-3",
+            "category": "Excipients",
+            "description": "Coating and solubility enhancer."
+        },
+        {
+            "id": 54,
+            "name": "Crospovidone (PVPP)",
+            "cas": "25249-54-1",
+            "category": "Excipients",
+            "description": "Disintegrant for fast-dissolving tablets."
+        },
+        {
+            "id": 55,
+            "name": "Sorbitol Solution 70%",
+            "cas": "50-70-4",
+            "category": "Excipients",
+            "description": "Humectant and plasticizer in syrups."
+        },
+        {
+            "id": 56,
+            "name": "Sodium CMC",
+            "cas": "9004-32-4",
+            "category": "Excipients",
+            "description": "Viscosity modifier and binder."
+        },
+        {
+            "id": 57,
+            "name": "Titanium Dioxide",
+            "cas": "13463-67-7",
+            "category": "Excipients",
+            "description": "White pigment for film coatings."
+        },
+        {
+            "id": 58,
+            "name": "Propylene Glycol",
+            "cas": "57-55-6",
+            "category": "Excipients",
+            "description": "Solvent and humectant in pharmaceutical formulations."
+        },
+        {
+            "id": 59,
+            "name": "Glycerin (Glycerol)",
+            "cas": "56-81-5",
+            "category": "Excipients",
+            "description": "Plasticizer, humectant in oral liquids."
+        },
+        {
+            "id": 60,
+            "name": "Ethyl Cellulose",
+            "cas": "9004-57-3",
+            "category": "Excipients",
+            "description": "Sustained release coating polymer."
+        },
+        {
+            "id": 61,
+            "name": "Acetonitrile HPLC Grade",
+            "cas": "75-05-8",
+            "category": "Lab Chemicals & Reagents",
+            "description": "HPLC-grade solvent for analytical laboratories."
+        },
+        {
+            "id": 62,
+            "name": "Methanol HPLC Grade",
+            "cas": "67-56-1",
+            "category": "Lab Chemicals & Reagents",
+            "description": "High-purity solvent for chromatographic analysis."
+        },
+        {
+            "id": 63,
+            "name": "Potassium Phosphate Monobasic",
+            "cas": "7778-77-0",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Buffer salt for HPLC mobile phases."
+        },
+        {
+            "id": 64,
+            "name": "Sodium Hydroxide AR",
+            "cas": "1310-73-2",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Strong base for titration and pH adjustment."
+        },
+        {
+            "id": 65,
+            "name": "Hydrochloric Acid 37%",
+            "cas": "7647-01-0",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Strong acid for dissolution testing."
+        },
+        {
+            "id": 66,
+            "name": "Sulfuric Acid AR",
+            "cas": "7664-93-9",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Analytical reagent grade for titrations."
+        },
+        {
+            "id": 67,
+            "name": "Ferric Chloride",
+            "cas": "7705-08-0",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Identification reagent for phenolic compounds."
+        },
+        {
+            "id": 68,
+            "name": "Potassium Dichromate",
+            "cas": "7778-50-9",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Oxidizing agent for standardization."
+        },
+        {
+            "id": 69,
+            "name": "Phosphoric Acid 85%",
+            "cas": "7664-38-2",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Used in buffer preparation and HPLC."
+        },
+        {
+            "id": 70,
+            "name": "EDTA Disodium Salt",
+            "cas": "139-33-3",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Chelating agent in titrations and formulations."
+        },
+        {
+            "id": 71,
+            "name": "Triton X-100",
+            "cas": "9002-93-1",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Non-ionic detergent for membrane solubilization."
+        },
+        {
+            "id": 72,
+            "name": "Buffer Solution pH 4.0",
+            "cas": "N/A",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Ready-to-use calibration buffer."
+        },
+        {
+            "id": 73,
+            "name": "Buffer Solution pH 7.0",
+            "cas": "N/A",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Ready-to-use calibration buffer."
+        },
+        {
+            "id": 74,
+            "name": "Phenolphthalein Indicator",
+            "cas": "77-09-8",
+            "category": "Lab Chemicals & Reagents",
+            "description": "pH indicator for acid-base titrations."
+        },
+        {
+            "id": 75,
+            "name": "Karl Fischer Reagent",
+            "cas": "N/A",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Water content determination by coulometric method."
+        },
+        {
+            "id": 76,
+            "name": "Toluene AR Grade",
+            "cas": "108-88-3",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Solvent for extractions and identity tests."
+        },
+        {
+            "id": 77,
+            "name": "Chloroform AR",
+            "cas": "67-66-3",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Solvent for limit tests and extractions."
+        },
+        {
+            "id": 78,
+            "name": "Ninhydrin Reagent",
+            "cas": "485-47-2",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Spray reagent for TLC of amino acids."
+        },
+        {
+            "id": 79,
+            "name": "Silver Nitrate AR",
+            "cas": "7761-88-8",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Used in chloride content determination."
+        },
+        {
+            "id": 80,
+            "name": "Copper Sulfate Pentahydrate",
+            "cas": "7758-99-8",
+            "category": "Lab Chemicals & Reagents",
+            "description": "Reagent for Biuret protein assay."
+        },
+        {
+            "id": 81,
+            "name": "Amoxicillin Trihydrate Capsules 500mg",
+            "cas": "61336-70-7",
+            "category": "Finished Formulation",
+            "description": "Broad-spectrum antibiotic for bacterial infections."
+        },
+        {
+            "id": 82,
+            "name": "Metformin HCl Tablets 500mg",
+            "cas": "1115-70-4",
+            "category": "Finished Formulation",
+            "description": "Oral antidiabetic tablet formulation."
+        },
+        {
+            "id": 83,
+            "name": "Pantoprazole Sodium Tablets 40mg",
+            "cas": "138786-67-1",
+            "category": "Finished Formulation",
+            "description": "Gastro-resistant tablet for acid reduction."
+        },
+        {
+            "id": 84,
+            "name": "Atorvastatin Tablets 10mg",
+            "cas": "134523-03-8",
+            "category": "Finished Formulation",
+            "description": "Cholesterol-lowering tablet formulation."
+        },
+        {
+            "id": 85,
+            "name": "Amlodipine Tablets 5mg",
+            "cas": "111470-99-6",
+            "category": "Finished Formulation",
+            "description": "Antihypertensive tablet for daily use."
+        },
+        {
+            "id": 86,
+            "name": "Cefixime Capsules 200mg",
+            "cas": "79350-37-1",
+            "category": "Finished Formulation",
+            "description": "Third-generation cephalosporin capsule."
+        },
+        {
+            "id": 87,
+            "name": "Azithromycin Tablets 500mg",
+            "cas": "83905-01-5",
+            "category": "Finished Formulation",
+            "description": "Macrolide antibiotic tablet formulation."
+        },
+        {
+            "id": 88,
+            "name": "Omeprazole Capsules 20mg",
+            "cas": "73590-58-6",
+            "category": "Finished Formulation",
+            "description": "Delayed-release capsule for acid peptic disorders."
+        },
+        {
+            "id": 89,
+            "name": "Pregabalin Capsules 75mg",
+            "cas": "148553-50-8",
+            "category": "Finished Formulation",
+            "description": "Hard gelatin capsule for neuropathic pain."
+        },
+        {
+            "id": 90,
+            "name": "Ciprofloxacin Tablets 500mg",
+            "cas": "85721-33-1",
+            "category": "Finished Formulation",
+            "description": "Fluoroquinolone antibiotic tablet."
+        },
+        {
+            "id": 91,
+            "name": "Losartan Tablets 50mg",
+            "cas": "124750-99-8",
+            "category": "Finished Formulation",
+            "description": "Antihypertensive tablet formulation."
+        },
+        {
+            "id": 92,
+            "name": "Metronidazole Tablets 400mg",
+            "cas": "443-48-1",
+            "category": "Finished Formulation",
+            "description": "Antiprotozoal and antibacterial tablet."
+        },
+        {
+            "id": 93,
+            "name": "Paracetamol Tablets 500mg",
+            "cas": "103-90-2",
+            "category": "Finished Formulation",
+            "description": "Analgesic and antipyretic tablet."
+        },
+        {
+            "id": 94,
+            "name": "Ibuprofen Tablets 400mg",
+            "cas": "15687-27-1",
+            "category": "Finished Formulation",
+            "description": "NSAID tablet for pain and inflammation."
+        },
+        {
+            "id": 95,
+            "name": "Doxycycline Capsules 100mg",
+            "cas": "10592-13-9",
+            "category": "Finished Formulation",
+            "description": "Tetracycline antibiotic capsule formulation."
+        },
+        {
+            "id": 96,
+            "name": "Cetirizine Tablets 10mg",
+            "cas": "83881-51-0",
+            "category": "Finished Formulation",
+            "description": "Antihistamine tablet for allergy relief."
+        },
+        {
+            "id": 97,
+            "name": "Montelukast Tablets 10mg",
+            "cas": "151767-02-1",
+            "category": "Finished Formulation",
+            "description": "Leukotriene antagonist for asthma management."
+        },
+        {
+            "id": 98,
+            "name": "Metoprolol Succinate ER 50mg",
+            "cas": "98418-47-4",
+            "category": "Finished Formulation",
+            "description": "Extended-release beta-blocker tablet."
+        },
+        {
+            "id": 99,
+            "name": "Rabeprazole Sodium Tablets 20mg",
+            "cas": "117976-90-6",
+            "category": "Finished Formulation",
+            "description": "PPI tablet for erosive GERD."
+        },
+        {
+            "id": 100,
+            "name": "Sertraline HCl Tablets 50mg",
+            "cas": "79559-97-0",
+            "category": "Finished Formulation",
+            "description": "SSRI antidepressant tablet formulation."
+        }
+    ]
+}

@@ -1,0 +1,124 @@
+.contact-page {
+    padding-bottom: 0;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.contact-info {
+    position: sticky;
+    top: calc(var(--navbar-height) + 2rem);
+}
+
+.contact-info__desc {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin-bottom: 3rem;
+    max-width: 480px;
+}
+
+.contact-info__list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-info__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+}
+
+.contact-info__icon {
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary-50);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    transition: all var(--transition-fast);
+}
+
+.contact-info__item:hover .contact-info__icon {
+    background: var(--gradient-primary);
+    color: white;
+    transform: scale(1.05);
+}
+
+.contact-info__item strong {
+    display: block;
+    font-size: 1.1rem;
+    color: var(--color-text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.contact-info__item a,
+.contact-info__item address {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    font-style: normal;
+    line-height: 1.6;
+    transition: color var(--transition-fast);
+}
+
+.contact-info__item a:hover {
+    color: var(--color-accent);
+}
+
+.contact-map {
+    background: white;
+}
+
+.contact-map__placeholder {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 4rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-map__placeholder::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.contact-map__placeholder h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-map__placeholder p {
+    color: rgba(255, 255, 255, 0.8);
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 1024px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .contact-info {
+        position: static;
+    }
+
+    .contact-info__desc {
+        max-width: 100%;
+    }
+}

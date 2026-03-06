@@ -1,0 +1,52 @@
+/* Glowing Background Blobs for specific sections */
+.bg-glow-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-glow-blob-1,
+.bg-glow-blob-2 {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.15;
+    animation: blobFloat 20s infinite alternate cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
+
+.bg-glow-blob-1 {
+    width: 600px;
+    height: 600px;
+    background: #0B3C5D;
+    top: -10%;
+    left: -10%;
+}
+
+.bg-glow-blob-2 {
+    width: 500px;
+    height: 500px;
+    background: #FF7A00;
+    bottom: -10%;
+    right: -10%;
+    animation-delay: -5s;
+    animation-duration: 25s;
+}
+
+@keyframes blobFloat {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(5%, 10%) scale(1.1);
+    }
+
+    66% {
+        transform: translate(-5%, 5%) scale(0.9);
+    }
+
+    100% {
+        transform: translate(0, -5%) scale(1);
+    }
+}

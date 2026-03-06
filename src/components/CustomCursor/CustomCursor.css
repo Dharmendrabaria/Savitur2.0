@@ -1,0 +1,40 @@
+.cursor-dot,
+.cursor-ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    border-radius: 50%;
+}
+
+.cursor-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #FF7A00;
+    mix-blend-mode: difference;
+    box-shadow: 0 0 4px rgba(255, 122, 0, 0.6);
+}
+
+.cursor-ring {
+    width: 44px;
+    height: 44px;
+    border: 1.5px solid rgba(255, 122, 0, 0.4);
+    /* The glow around the ring makes it feel premium */
+    box-shadow: 0 0 12px rgba(255, 122, 0, 0.15);
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    mix-blend-mode: difference;
+}
+
+/* Hide default cursor on interactive stuff globally */
+body {
+    cursor: none !important;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+    cursor: none !important;
+}

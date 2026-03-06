@@ -1,0 +1,75 @@
+
+> pharma@0.0.0 lint
+> eslint .
+
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\components\ContactForm\ContactForm.jsx
+  26:13  error  Error: This value cannot be modified
+
+Modifying a variable defined outside a component or hook is not allowed. Consider using an effect.
+
+  24 |             );
+  25 |             const mailtoLink = `mailto:info@saviturlifescience.com?subject=${subject}&body=${body}`;
+> 26 |             window.location.href = mailtoLink;
+     |             ^^^^^^^^^^^^^^^ value cannot be modified
+  27 |
+  28 |             // Simulate success after redirect attempt
+  29 |             setTimeout(() => {  react-hooks/immutability
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\components\Hero\Hero.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\components\LoadingScreen\LoadingScreen.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\components\Navbar\Navbar.jsx
+  28:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  26 |
+  27 |     useEffect(() => {
+> 28 |         setMobileOpen(false);
+     |         ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  29 |         setProductsOpen(false);
+  30 |     }, [location]);
+  31 |  react-hooks/set-state-in-effect
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\hooks\useInstallPrompt.js
+  11:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   9 |         // Check if already installed
+  10 |         if (window.matchMedia('(display-mode: standalone)').matches) {
+> 11 |             setIsInstalled(true);
+     |             ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |             return;
+  13 |         }
+  14 |  react-hooks/set-state-in-effect
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\pages\About\About.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\pages\Contact\Contact.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\pages\Home\Home.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\pages\Products\Products.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\Vivek\OneDrive\Desktop\pharma\src\pages\Services\Services.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+??? 10 problems (10 errors, 0 warnings)
+

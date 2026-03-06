@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "title": "Pharmaceutical Raw Material Sourcing",
+        "icon": "FaFlask",
+        "description": "Strategic sourcing of APIs, intermediates, and excipients from qualified global suppliers with full regulatory compliance.",
+        "features": [
+            "GMP-certified suppliers",
+            "Rate arbitrage analysis",
+            "Multi-source qualification",
+            "REACH compliant materials"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Regulatory & Quality Guidance",
+        "icon": "FaFileAlt",
+        "description": "Expert consultation for regulatory submissions, dossier preparation, and quality system alignment for domestic and export markets.",
+        "features": [
+            "DMF & ASMF support",
+            "COA & CoC documentation",
+            "Impurity profiling guidance",
+            "WHO-GMP alignment"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Process Optimization & Scale-Up",
+        "icon": "FaCogs",
+        "description": "Technical support from laboratory scale through commercial manufacturing, ensuring yield improvement and cost optimization.",
+        "features": [
+            "Lab to pilot scale-up",
+            "Yield improvement",
+            "Process risk assessment",
+            "Technology transfer support"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Supply Chain Risk Mitigation",
+        "icon": "FaShieldAlt",
+        "description": "Proactive supply chain assessment, alternate source identification, and inventory strategy planning to ensure uninterrupted supply.",
+        "features": [
+            "Dual/multi-source strategy",
+            "Supplier audit coordination",
+            "Safety stock planning",
+            "Geopolitical risk mapping"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Analytical Method Consulting",
+        "icon": "FaMicroscope",
+        "description": "Guidance on analytical method development, validation, and transfer for chemical and biological testing requirements.",
+        "features": [
+            "HPLC method development",
+            "ICH Q2(R1) validation",
+            "Method transfer protocols",
+            "Stability testing support"
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Global Trade & Logistics Support",
+        "icon": "FaGlobe",
+        "description": "End-to-end import-export facilitation including documentation, customs clearance, and cold chain management for temperature-sensitive materials.",
+        "features": [
+            "Import/Export documentation",
+            "Customs clearance",
+            "Cold chain logistics",
+            "FSSAI & CDSCO compliance"
+        ]
+    }
+]
